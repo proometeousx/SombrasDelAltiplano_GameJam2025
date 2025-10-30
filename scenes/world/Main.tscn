@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cs5nnbihsc8q3"]
+
+[node name="Main" type="Node2D"]
+
+[node name="CanvasModulate" type="CanvasModulate" parent="."]
+color = Color(0.0627451, 0.0627451, 0.0941176, 1)
+
+[node name="PointLight2D" type="PointLight2D" parent="."]
+color = Color(0.701961, 0.72549, 1, 1)
+energy = 0.65
+range_z_min = 800
+range_z_max = 800
